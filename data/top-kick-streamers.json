@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-29T16:36:46.592561+00:00",
+  "scraped_at": "2026-12-02T05:11:30.986969+00:00",
   "source": "streamscharts.com",
   "channels": [
     {
@@ -16,10 +16,26 @@
       "followers": 5575097,
       "peak_viewers": 4001560,
       "peak_viewers_date": "Oct 19, 2025",
-      "latest_stream": "Today"
+      "latest_stream": "3 days ago"
     },
     {
       "rank": 2,
+      "name": "lacobraaa",
+      "slug": "lacobraaa",
+      "url": "https://kick.com/lacobraaa",
+      "avatar": "https://files.kick.com/images/user/31424479/profile_image/conversion/9e6489f8-4629-4aa3-8034-d8cb428a6516-thumb.webp",
+      "country": "Argentina",
+      "country_code": "AR",
+      "language": "ES",
+      "primary_game": "Just Chatting",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/just-chatting",
+      "followers": 3224226,
+      "peak_viewers": 646919,
+      "peak_viewers_date": "Nov 15, 2026",
+      "latest_stream": "1 day ago"
+    },
+    {
+      "rank": 3,
       "name": "sxb",
       "slug": "sxb",
       "url": "https://kick.com/sxb",
@@ -32,23 +48,7 @@
       "followers": 3211425,
       "peak_viewers": 690753,
       "peak_viewers_date": "Jun 02, 2024",
-      "latest_stream": "Today"
-    },
-    {
-      "rank": 3,
-      "name": "lacobraaa",
-      "slug": "lacobraaa",
-      "url": "https://kick.com/lacobraaa",
-      "avatar": "https://files.kick.com/images/user/31424479/profile_image/conversion/9e6489f8-4629-4aa3-8034-d8cb428a6516-thumb.webp",
-      "country": "Argentina",
-      "country_code": "AR",
-      "language": "ES",
-      "primary_game": "Just Chatting",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/just-chatting",
-      "followers": 3209542,
-      "peak_viewers": 646919,
-      "peak_viewers_date": "Nov 15, 2026",
-      "latest_stream": "Today"
+      "latest_stream": "2 days ago"
     },
     {
       "rank": 4,
@@ -61,7 +61,7 @@
       "language": "ES",
       "primary_game": "Just Chatting",
       "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/just-chatting",
-      "followers": 3066556,
+      "followers": 3086293,
       "peak_viewers": 334548,
       "peak_viewers_date": "May 31, 2026",
       "latest_stream": "Today"
@@ -75,12 +75,12 @@
       "country": null,
       "country_code": null,
       "language": "ES",
-      "primary_game": "Grand Theft Auto VI (GTA)",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/grand-theft-auto-vi-gta",
-      "followers": 2452824,
+      "primary_game": "Just Chatting",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/just-chatting",
+      "followers": 2488139,
       "peak_viewers": 739198,
       "peak_viewers_date": "Oct 04, 2026",
-      "latest_stream": "3 days ago"
+      "latest_stream": "1 day ago"
     },
     {
       "rank": 6,
@@ -96,7 +96,7 @@
       "followers": 2310521,
       "peak_viewers": 1359663,
       "peak_viewers_date": "Aug 03, 2025",
-      "latest_stream": "Today"
+      "latest_stream": "3 days ago"
     },
     {
       "rank": 7,
@@ -107,12 +107,12 @@
       "country": null,
       "country_code": null,
       "language": "TR",
-      "primary_game": "Grand Theft Auto VI (GTA)",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/grand-theft-auto-vi-gta",
-      "followers": 2119584,
+      "primary_game": "Grand Theft Auto V (GTA)",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/grand-theft-auto-v-gta",
+      "followers": 2142408,
       "peak_viewers": 273899,
       "peak_viewers_date": "Nov 18, 2026",
-      "latest_stream": "4 days ago"
+      "latest_stream": "1 day ago"
     },
     {
       "rank": 8,
@@ -123,15 +123,31 @@
       "country": null,
       "country_code": null,
       "language": "ES",
-      "primary_game": "IRL",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/irl",
-      "followers": 2116971,
+      "primary_game": "Just Chatting",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/just-chatting",
+      "followers": 2120780,
       "peak_viewers": 612169,
       "peak_viewers_date": "Sep 02, 2026",
       "latest_stream": "1 day ago"
     },
     {
       "rank": 9,
+      "name": "abodby",
+      "slug": "abodby",
+      "url": "https://kick.com/abodby",
+      "avatar": "https://files.kick.com/images/user/16567613/profile_image/conversion/c8e451f3-2545-46c6-9489-3b619d5431c8-thumb.webp",
+      "country": null,
+      "country_code": null,
+      "language": "AR",
+      "primary_game": "Garena Free Fire",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/garena-free-fire",
+      "followers": 1997719,
+      "peak_viewers": 27651,
+      "peak_viewers_date": "Sep 17, 2025",
+      "latest_stream": "Today"
+    },
+    {
+      "rank": 10,
       "name": "drb7h",
       "slug": "drb7h",
       "url": "https://kick.com/drb7h",
@@ -144,23 +160,7 @@
       "followers": 1988750,
       "peak_viewers": 326305,
       "peak_viewers_date": "Nov 14, 2025",
-      "latest_stream": "4 days ago"
-    },
-    {
-      "rank": 10,
-      "name": "abodby",
-      "slug": "abodby",
-      "url": "https://kick.com/abodby",
-      "avatar": "https://files.kick.com/images/user/16567613/profile_image/conversion/c8e451f3-2545-46c6-9489-3b619d5431c8-thumb.webp",
-      "country": null,
-      "country_code": null,
-      "language": "AR",
-      "primary_game": "Garena Free Fire",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/garena-free-fire",
-      "followers": 1953650,
-      "peak_viewers": 27651,
-      "peak_viewers_date": "Sep 17, 2025",
-      "latest_stream": "Today"
+      "latest_stream": "7 days ago"
     },
     {
       "rank": 11,
@@ -173,7 +173,7 @@
       "language": "EN",
       "primary_game": "Just Chatting",
       "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/just-chatting",
-      "followers": 1886753,
+      "followers": 1903956,
       "peak_viewers": 169794,
       "peak_viewers_date": "Oct 30, 2025",
       "latest_stream": "Today"
@@ -189,10 +189,10 @@
       "language": "AR",
       "primary_game": "PUBG Mobile",
       "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/pubg-mobile",
-      "followers": 1667001,
+      "followers": 1693722,
       "peak_viewers": 64708,
       "peak_viewers_date": "Dec 24, 2024",
-      "latest_stream": "1 day ago"
+      "latest_stream": "Today"
     },
     {
       "rank": 13,
@@ -208,7 +208,7 @@
       "followers": 1561823,
       "peak_viewers": 376600,
       "peak_viewers_date": "Nov 17, 2026",
-      "latest_stream": "6 days ago"
+      "latest_stream": "22 Nov, 26"
     },
     {
       "rank": 14,
@@ -219,9 +219,9 @@
       "country": null,
       "country_code": null,
       "language": "AR",
-      "primary_game": "Codenames",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/codenames",
-      "followers": 1517693,
+      "primary_game": "Counter-Strike 2",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/counter-strike-2",
+      "followers": 1546837,
       "peak_viewers": 179834,
       "peak_viewers_date": "Oct 09, 2026",
       "latest_stream": "Today"
@@ -240,7 +240,7 @@
       "followers": 1505278,
       "peak_viewers": 149766,
       "peak_viewers_date": "Sep 08, 2025",
-      "latest_stream": "Today"
+      "latest_stream": "2 days ago"
     },
     {
       "rank": 16,
@@ -251,31 +251,15 @@
       "country": null,
       "country_code": null,
       "language": "AR",
-      "primary_game": "Call of Duty: Modern Warfare 4",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/call-of-duty-modern-warfare-4",
-      "followers": 1467156,
+      "primary_game": "Counter-Strike 2",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/counter-strike-2",
+      "followers": 1493636,
       "peak_viewers": 212915,
       "peak_viewers_date": "May 23, 2025",
       "latest_stream": "Today"
     },
     {
       "rank": 17,
-      "name": "n3on",
-      "slug": "n3on",
-      "url": "https://kick.com/n3on",
-      "avatar": "https://files.kick.com/images/user/1269875/profile_image/conversion/146ebe46-9895-49d9-8083-d416ea340146-thumb.webp",
-      "country": null,
-      "country_code": null,
-      "language": "EN",
-      "primary_game": "IRL",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/irl",
-      "followers": 1428476,
-      "peak_viewers": 153406,
-      "peak_viewers_date": "Jan 18, 2024",
-      "latest_stream": "Today"
-    },
-    {
-      "rank": 18,
       "name": "coringa",
       "slug": "coringa",
       "url": "https://kick.com/coringa",
@@ -283,11 +267,27 @@
       "country": null,
       "country_code": null,
       "language": "PT",
-      "primary_game": "Special Events",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/special-events",
-      "followers": 1422057,
+      "primary_game": "Kings League",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/kings-league",
+      "followers": 1446907,
       "peak_viewers": 371576,
       "peak_viewers_date": "Nov 27, 2026",
+      "latest_stream": "1 day ago"
+    },
+    {
+      "rank": 18,
+      "name": "n3on",
+      "slug": "n3on",
+      "url": "https://kick.com/n3on",
+      "avatar": "https://files.kick.com/images/user/1269875/profile_image/conversion/146ebe46-9895-49d9-8083-d416ea340146-thumb.webp",
+      "country": null,
+      "country_code": null,
+      "language": "EN",
+      "primary_game": "Slots &amp; Casino",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/slots--casino",
+      "followers": 1445871,
+      "peak_viewers": 153406,
+      "peak_viewers_date": "Jan 18, 2024",
       "latest_stream": "1 day ago"
     },
     {
@@ -299,12 +299,12 @@
       "country": null,
       "country_code": null,
       "language": "ES",
-      "primary_game": "Q Remastered",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/q-remastered",
-      "followers": 1325085,
+      "primary_game": "Games + Demos",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/games--demos",
+      "followers": 1336278,
       "peak_viewers": 86485,
       "peak_viewers_date": "Nov 17, 2024",
-      "latest_stream": "1 day ago"
+      "latest_stream": "2 days ago"
     },
     {
       "rank": 20,
@@ -317,10 +317,10 @@
       "language": "ES",
       "primary_game": "IRL",
       "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/irl",
-      "followers": 1235748,
+      "followers": 1237548,
       "peak_viewers": 141941,
       "peak_viewers_date": "Oct 23, 2026",
-      "latest_stream": "Today"
+      "latest_stream": "2 days ago"
     }
   ]
 }
