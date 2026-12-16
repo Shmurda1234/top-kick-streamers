@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-13T23:19:02.916284+00:00",
+  "scraped_at": "2026-12-16T03:18:45.785248+00:00",
   "source": "streamscharts.com",
   "channels": [
     {
@@ -13,7 +13,7 @@
       "language": "ES",
       "primary_game": "Special Events",
       "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/special-events",
-      "followers": 5800134,
+      "followers": 5859860,
       "peak_viewers": 4001560,
       "peak_viewers_date": "Oct 19, 2025",
       "latest_stream": "Today"
@@ -29,19 +29,35 @@
       "language": "ES",
       "primary_game": "Just Chatting",
       "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/just-chatting",
-      "followers": 3397049,
+      "followers": 3435455,
       "peak_viewers": 646919,
       "peak_viewers_date": "Nov 15, 2026",
       "latest_stream": "Today"
     },
     {
       "rank": 3,
+      "name": "davooxeneize",
+      "slug": "davooxeneize",
+      "url": "https://kick.com/davooxeneize",
+      "avatar": "https://files.kick.com/images/user/31252219/profile_image/conversion/a1d2e02b-82f0-4abb-b8f2-9ed58bd7c982-thumb.webp",
+      "country": "Argentina",
+      "country_code": "AR",
+      "language": "ES",
+      "primary_game": "Just Chatting",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/just-chatting",
+      "followers": 3239633,
+      "peak_viewers": 334548,
+      "peak_viewers_date": "May 31, 2026",
+      "latest_stream": "Today"
+    },
+    {
+      "rank": 4,
       "name": "sxb",
       "slug": "sxb",
       "url": "https://kick.com/sxb",
       "avatar": "https://files.kick.com/images/user/18838562/profile_image/conversion/8a124c9d-761a-4e7e-93ed-03cccaa11c02-thumb.webp",
-      "country": "Saudi Arabia",
-      "country_code": "SA",
+      "country": null,
+      "country_code": null,
       "language": "AR",
       "primary_game": "Grand Theft Auto V (GTA)",
       "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/grand-theft-auto-v-gta",
@@ -49,22 +65,6 @@
       "peak_viewers": 690753,
       "peak_viewers_date": "Jun 02, 2024",
       "latest_stream": "29 Nov, 26"
-    },
-    {
-      "rank": 4,
-      "name": "davooxeneize",
-      "slug": "davooxeneize",
-      "url": "https://kick.com/davooxeneize",
-      "avatar": "https://files.kick.com/images/user/31252219/profile_image/conversion/a1d2e02b-82f0-4abb-b8f2-9ed58bd7c982-thumb.webp",
-      "country": null,
-      "country_code": null,
-      "language": "ES",
-      "primary_game": "Just Chatting",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/just-chatting",
-      "followers": 3207092,
-      "peak_viewers": 334548,
-      "peak_viewers_date": "May 31, 2026",
-      "latest_stream": "Today"
     },
     {
       "rank": 5,
@@ -75,12 +75,12 @@
       "country": null,
       "country_code": null,
       "language": "ES",
-      "primary_game": "Counter-Strike 2",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/counter-strike-2",
-      "followers": 2576744,
+      "primary_game": "Roblox",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/roblox",
+      "followers": 2626373,
       "peak_viewers": 739198,
       "peak_viewers_date": "Oct 04, 2026",
-      "latest_stream": "2 days ago"
+      "latest_stream": "Today"
     },
     {
       "rank": 6,
@@ -93,29 +93,13 @@
       "language": "ES",
       "primary_game": "IRL",
       "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/irl",
-      "followers": 2407525,
+      "followers": 2433691,
       "peak_viewers": 1359663,
       "peak_viewers_date": "Aug 03, 2025",
       "latest_stream": "Today"
     },
     {
       "rank": 7,
-      "name": "rraenee",
-      "slug": "rraenee",
-      "url": "https://kick.com/rraenee",
-      "avatar": "https://files.kick.com/images/user/27259381/profile_image/conversion/b2f4bde9-a1e6-48d4-934d-d9d7c6e39a09-thumb.webp",
-      "country": null,
-      "country_code": null,
-      "language": "TR",
-      "primary_game": "Games + Demos",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/games--demos",
-      "followers": 2197188,
-      "peak_viewers": 273899,
-      "peak_viewers_date": "Nov 18, 2026",
-      "latest_stream": "Today"
-    },
-    {
-      "rank": 8,
       "name": "abodby",
       "slug": "abodby",
       "url": "https://kick.com/abodby",
@@ -125,10 +109,26 @@
       "language": "AR",
       "primary_game": "Garena Free Fire",
       "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/garena-free-fire",
-      "followers": 2193965,
+      "followers": 2251951,
       "peak_viewers": 27651,
       "peak_viewers_date": "Sep 17, 2025",
       "latest_stream": "Today"
+    },
+    {
+      "rank": 8,
+      "name": "rraenee",
+      "slug": "rraenee",
+      "url": "https://kick.com/rraenee",
+      "avatar": "https://files.kick.com/images/user/27259381/profile_image/conversion/b2f4bde9-a1e6-48d4-934d-d9d7c6e39a09-thumb.webp",
+      "country": null,
+      "country_code": null,
+      "language": "TR",
+      "primary_game": "Just Chatting",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/just-chatting",
+      "followers": 2208740,
+      "peak_viewers": 273899,
+      "peak_viewers_date": "Nov 18, 2026",
+      "latest_stream": "1 day ago"
     },
     {
       "rank": 9,
@@ -141,10 +141,10 @@
       "language": "ES",
       "primary_game": "IRL",
       "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/irl",
-      "followers": 2155782,
+      "followers": 2166800,
       "peak_viewers": 612169,
       "peak_viewers_date": "Sep 02, 2026",
-      "latest_stream": "Today"
+      "latest_stream": "1 day ago"
     },
     {
       "rank": 10,
@@ -155,9 +155,9 @@
       "country": null,
       "country_code": null,
       "language": "AR",
-      "primary_game": "IRL",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/irl",
-      "followers": 2104650,
+      "primary_game": "Grand Theft Auto V (GTA)",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/grand-theft-auto-v-gta",
+      "followers": 2126629,
       "peak_viewers": 326305,
       "peak_viewers_date": "Nov 14, 2025",
       "latest_stream": "Today"
@@ -173,10 +173,10 @@
       "language": "EN",
       "primary_game": "Just Chatting",
       "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/just-chatting",
-      "followers": 1971057,
+      "followers": 2003499,
       "peak_viewers": 169794,
       "peak_viewers_date": "Oct 30, 2025",
-      "latest_stream": "1 day ago"
+      "latest_stream": "Today"
     },
     {
       "rank": 12,
@@ -187,9 +187,9 @@
       "country": null,
       "country_code": null,
       "language": "AR",
-      "primary_game": "Mortal Shell II",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/mortal-shell-ii",
-      "followers": 1757831,
+      "primary_game": "Elden Ring: Nightreign",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/elden-ring-nightreign",
+      "followers": 1778610,
       "peak_viewers": 64708,
       "peak_viewers_date": "Dec 24, 2024",
       "latest_stream": "Today"
@@ -208,7 +208,7 @@
       "followers": 1727202,
       "peak_viewers": 376600,
       "peak_viewers_date": "Nov 17, 2026",
-      "latest_stream": "2 days ago"
+      "latest_stream": "4 days ago"
     },
     {
       "rank": 14,
@@ -219,9 +219,9 @@
       "country": null,
       "country_code": null,
       "language": "AR",
-      "primary_game": "Chat Roulette",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/chat-roulette",
-      "followers": 1669857,
+      "primary_game": "EA Sports FC 27",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/ea-sports-fc-27",
+      "followers": 1713617,
       "peak_viewers": 179834,
       "peak_viewers_date": "Oct 09, 2026",
       "latest_stream": "Today"
@@ -235,9 +235,9 @@
       "country": null,
       "country_code": null,
       "language": "AR",
-      "primary_game": "Counter-Strike 2",
-      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/counter-strike-2",
-      "followers": 1600311,
+      "primary_game": "Rocket League",
+      "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/rocket-league",
+      "followers": 1628200,
       "peak_viewers": 212915,
       "peak_viewers_date": "May 23, 2025",
       "latest_stream": "Today"
@@ -253,10 +253,10 @@
       "language": "PT",
       "primary_game": "IRL",
       "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/irl",
-      "followers": 1587030,
+      "followers": 1604913,
       "peak_viewers": 371576,
       "peak_viewers_date": "Nov 27, 2026",
-      "latest_stream": "Today"
+      "latest_stream": "1 day ago"
     },
     {
       "rank": 17,
@@ -269,7 +269,7 @@
       "language": "ES",
       "primary_game": "Grand Theft Auto V (GTA)",
       "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/grand-theft-auto-v-gta",
-      "followers": 1559545,
+      "followers": 1579422,
       "peak_viewers": 149766,
       "peak_viewers_date": "Sep 08, 2025",
       "latest_stream": "1 day ago"
@@ -285,10 +285,10 @@
       "language": "EN",
       "primary_game": "IRL",
       "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/irl",
-      "followers": 1531807,
+      "followers": 1556187,
       "peak_viewers": 153406,
       "peak_viewers_date": "Jan 18, 2024",
-      "latest_stream": "Today"
+      "latest_stream": "1 day ago"
     },
     {
       "rank": 19,
@@ -304,7 +304,7 @@
       "followers": 1368452,
       "peak_viewers": 86485,
       "peak_viewers_date": "Nov 17, 2024",
-      "latest_stream": "6 days ago"
+      "latest_stream": "07 Dec, 26"
     },
     {
       "rank": 20,
@@ -317,10 +317,10 @@
       "language": "ES",
       "primary_game": "IRL",
       "primary_game_icon": "https://cdnr.escharts.com/games/78/slug/irl",
-      "followers": 1284973,
+      "followers": 1302418,
       "peak_viewers": 141941,
       "peak_viewers_date": "Oct 23, 2026",
-      "latest_stream": "Today"
+      "latest_stream": "1 day ago"
     }
   ]
 }
